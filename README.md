@@ -1,12 +1,12 @@
-Project Title: Plotting Neurosynth meta-analysis fMRI data about anxiety
+**Project Title:** Plotting Neurosynth meta-analysis fMRI data about anxiety
 <br>
-Name: Lucy Schmitz
+**Name:** Lucy Schmitz
 <br>
-Date notebook completed: 04.12.2026
+**Date notebook completed:** 04.12.2026
 <br>
-Link to Neurosynth page: https://neurosynth.org/analyses/terms/anxiety/
+**Link to Neurosynth page:** https://neurosynth.org/analyses/terms/anxiety/
 
-Table of contents:
+**Table of contents:**
 <br>
 Data used: 
 <br>
@@ -38,7 +38,7 @@ This project visualises Neurosynth meta-analysis fMRI data for the term "anxiety
 <br>
 Language: Python 3.12.4
 <br>
-Packages: os; glob; matplotlib; nilearn; nibabel
+Packages: os, glob, matplotlib, nilearn, nibabel
 
 Virtual environment manager: conda
 <br>
